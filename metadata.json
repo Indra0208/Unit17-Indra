@@ -1,0 +1,6 @@
+{
+  "name": "PedalSafe Studio — Children's Cycling Safety Animation",
+  "description": "A 4-minute animated cycling helmet safety film for children aged 7–9, accompanied by full studio design documentation, legal and ethical compliance, storyboard annotations, testing, and evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
